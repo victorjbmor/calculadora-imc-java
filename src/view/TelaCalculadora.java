@@ -34,7 +34,7 @@ public class TelaCalculadora {
 		Button botaoCalcular = new Button("Calcular IMC");
 		
 		// Evento do botão (chama o controller)
-		botaoCalcular.setOnAction (e -> {
+		botaoCalcular.setOnAction (_ -> {
 			String pesoTexto = campoPeso.getText();
 			String alturaTexto = campoAltura.getText();
 			
